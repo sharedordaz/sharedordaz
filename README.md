@@ -1,47 +1,55 @@
-# 💻 Welcome to My GitHub Profile!
+# Hi, I'm Shared Ordaz 👋
 
-Hi there! 👋 I'm Shared Ordaz, a Software Developer from BYU Idaho. I appreciate efficiency, creativity, and i'm thrilled to hear about your projects.
+**Software Developer | Full-Stack & Backend Development | Founder of Bashee Technologies**
 
----
+I'm a software developer based in Mexico, with a Bachelor of Science in Software Development from Brigham Young University–Idaho. Through Bashee Technologies, I develop software and web solutions for small businesses, with a background in Linux consulting and technical support.
 
-## 🌟 About Me
+I'm currently open to software development opportunities and collaborations.
 
-- 🎓 **Professional Role:** [Software Developer | IT Engineer]
-- 🎯 **Specialties:** [Full-Stack Development, Python, React, NodeJs  Linux IT Engineer]
-- 📚 **Education:** [Bachelor Degree at BYU Idaho (On Progress), Self Taught IT Engineer with years of experience]
-- 🌱 **Interests:** [Music, Reading, Bakery, Cryptotrading, Learning new skills]
+## Featured projects
 
----
+| Project | Description | Technologies |
+| --- | --- | --- |
+| **Chuck Chock** | Initial backend for a ride-hailing platform (project on hold). | Java 21, Spring Boot, PostgreSQL |
+| **[Darmax Impresores](https://darmaximpresores.net)** | Commercial landing page developed for a client. | HTML, CSS, modular JavaScript |
+| **[Bashee Technologies](https://bashee.net)** | My software services website, currently in development. | HTML, CSS, modular JavaScript |
+| **Cruzader Block** | Web-filtering browser extension for Chrome and Firefox; store publication pending. | JavaScript, WebExtensions |
 
-## 🛠️ skills and technologies
+## Tech stack
 
-Here are some of the tools, technologies, and languages I work with regularly:
+**Backend**
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-222222?style=flat-square&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
----
+**Frontend & mobile**
 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-## 📊 GitHub Stats
+**Tools & systems**
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sharedordaz&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sharedordaz&layout=compact&theme=radical)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker%20(basic)-2496ED?style=flat-square&logo=docker&logoColor=white)
 
----
+## Education
 
-## 📫 Let's Connect
+- **Bachelor of Science in Software Development** — BYU-Idaho, December 2025
+- **Associate of Applied Science in Software Development** — BYU-Idaho, August 2025
 
-Feel free to reach out if you'd like to collaborate or just say hello!
+## Connect
 
-- 📧 Email: [sharedordaz@live.com.mx]
-- 💼 LinkedIn: [https://www.linkedin.com/in/sharedordaz]
+- [LinkedIn](https://www.linkedin.com/in/sharedordaz/)
+- [Bashee Technologies](https://bashee.net)
+- [Email me](mailto:sharedordaz@live.com.mx)
 
-Thanks for stopping by! 😊
+Native Spanish · Advanced English
